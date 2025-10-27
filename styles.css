@@ -1,0 +1,19 @@
+:root{ --bg:#0f172a; --card:#0b1220; --accent:#60a5fa; color-scheme: dark }
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:linear-gradient(180deg,#071025,#081126);color:#e6eef8;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{width:100%;max-width:980px;background:rgba(255,255,255,0.03);border-radius:12px;padding:20px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+h1{text-align:center;margin:0 0 10px}
+.picker, .battle{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;margin-bottom:12px}
+.emoji-row{display:flex;flex-wrap:wrap;gap:8px}
+.emo{font-size:24px;padding:10px;border-radius:8px;border:2px solid transparent;background:transparent;cursor:pointer}
+.emo.selected{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 6px 18px rgba(96,165,250,0.12)}
+.stats{display:flex;gap:16px;margin-top:12px}
+.big{font-size:36px}
+.controls{display:flex;gap:8px}
+.controls button{padding:8px 12px;border-radius:8px;border:0;background:linear-gradient(90deg,#334155,#0f172a);cursor:pointer}
+.opponent-card{margin-top:12px;padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);min-height:72px;display:flex;align-items:center;gap:12px}
+.opp-emoji{font-size:44px}
+.log{margin-top:12px}
+.log-body{max-height:180px;overflow:auto;padding:8px;border-radius:8px;background:rgba(0,0,0,0.2)}
+.muted{opacity:0.6}
+.footer{text-align:center;opacity:0.8;margin-top:10px}
